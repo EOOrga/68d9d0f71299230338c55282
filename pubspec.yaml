@@ -1,4 +1,4 @@
-name: bretonnier_carole
+name: brenier_ca
 description: "Local operations workspace for leads, bookings, quality checks, and shifts."
 publish_to: 'none'
 version: 1.0.0+1
@@ -26,4 +26,6 @@ flutter_launcher_icons:
   android: true
   ios: false
   image_path: "docs/icon.png"
+  adaptive_icon_foreground: docs/icon.png
+  adaptive_icon_background: "#002AB3"
   min_sdk_android: 23
